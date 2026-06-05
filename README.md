@@ -1,11 +1,11 @@
-# Personal Resume Website - ICT171 Cloud Server Project
+ # Personal Resume Website - ICT171 Cloud Server Project
 
 **Student:** Oscar | **Student ID:** 34759635
 **Unit:** ICT171 Introduction to Server Environments and Architectures
 **Live Site:** [171oh.site](https://171oh.site)
 **Server IP:** `98.85.246.55`
 **DNS Entry:** `171oh.site -> 98.85.246.55`
-**Video Explainer:** [Link to video](https://your-video-link-here)
+**Video Explainer:** [Link to video](https://youtu.be/WiiQo3DGJ_w)
 
 ---
 
@@ -312,5 +312,5 @@ sudo systemctl reload apache2
 - Electronic Frontier Foundation. (n.d.). *Certbot documentation*. https://certbot.eff.org/
 - Let's Encrypt. (n.d.). *Getting started*. https://letsencrypt.org/getting-started/
 - Open Source Initiative. (n.d.). *The MIT license*. https://opensource.org/licenses/MIT
-- Microsoft. (n.d.). *Remote - SSH extension*. https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh/MIT
+- Microsoft. (n.d.). *Remote - SSH extension*. https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-sshcode-remote.remote-ssh/MIT
 - Microsoft. (n.d.). *Remote - SSH extension*. https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
